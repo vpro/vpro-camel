@@ -64,7 +64,7 @@
     <newrelic.version>8.12.0</newrelic.version>
     <log4j.version>2.20.0</log4j.version>
     <vpro.shared.version>5.2.0</vpro.shared.version>
-    <apache.mina.sshd.version>2.13.2</apache.mina.sshd.version>
+    <apache.mina.sshd.version>2.19.0</apache.mina.sshd.version>
   </properties>
 
   <build>
